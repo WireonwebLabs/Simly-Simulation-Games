@@ -8,25 +8,24 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Simly-Simulation-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Simly-Simulation-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Simly** — Discover Simly the ultimate Simulation Games
+**Simly** — 探索 Simly 终极模拟游戏
 
-[**⬇ Download Simly APK**](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases/download/v15/Simly-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/simly)
+[**⬇ 下载 Simly APK**](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases/download/v15/Simly-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/simly)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Simly banner" />
   <img src="assets/screenshot-1.png" width="230" alt="Simly screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Simly screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Simly screenshot 3" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Simly screenshot 3" />
 </p>
 
 ## 功能亮点
 
-- **Why Players Choose Simly:** Weekly Content Updates: Fresh new games are added regularly to keep the library exciting.
-- **Accessible Controls:** Super easy to play and navigate, making it an excellent choice for players of all skill levels.
-- **Vibrant Visuals:** Enjoy colorful graphics paired with smooth, satisfying gameplay mechanics.
-- **Offline Support:** No active internet connection required for the majority of the games.
-- **Shared Leaderboards:** Challenge your friends and track your high scores on global leaderboards.
-- **Structured Progress:** Completely free to play with transparent in-game rewards.
+- **无障碍控制:** 超级容易玩和导航，使其成为所有技能水平的玩家的绝佳选择。
+- **充满活力的视觉效果:** 享受色彩缤纷的图形和流畅、令人满意的游戏机制。
+- **离线支持:** 大多数游戏不需要有效的互联网连接。
+- **共享排行榜:** 挑战你的朋友并在全球排行榜上追踪你的高分。
+- **结构化进展:** 完全免费，游戏内奖励透明。
 
 ## 安装方法
 
@@ -39,4 +38,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: simly, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>关键词: 简单地, 复古与街机, 安卓游戏, 复古游戏, 拱廊, 手机游戏, apk下载</sub>

@@ -8,25 +8,24 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Simly-Simulation-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Simly-Simulation-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Simly** — Discover Simly the ultimate Simulation Games
+**Simly** — Scopri semplicemente i giochi di simulazione definitivi
 
-[**⬇ Download Simly APK**](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases/download/v15/Simly-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases) · [Sito web](https://wireonweblabs.netlify.app/app/simly)
+[**⬇ Scarica Simly APK**](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases/download/v15/Simly-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases) · [Sito web](https://wireonweblabs.netlify.app/app/simly)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Simly banner" />
   <img src="assets/screenshot-1.png" width="230" alt="Simly screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Simly screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Simly screenshot 3" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Simly screenshot 3" />
 </p>
 
 ## Funzionalità
 
-- **Why Players Choose Simly:** Weekly Content Updates: Fresh new games are added regularly to keep the library exciting.
-- **Accessible Controls:** Super easy to play and navigate, making it an excellent choice for players of all skill levels.
-- **Vibrant Visuals:** Enjoy colorful graphics paired with smooth, satisfying gameplay mechanics.
-- **Offline Support:** No active internet connection required for the majority of the games.
-- **Shared Leaderboards:** Challenge your friends and track your high scores on global leaderboards.
-- **Structured Progress:** Completely free to play with transparent in-game rewards.
+- **Controlli accessibili:** Super facile da giocare e da navigare, il che lo rende una scelta eccellente per giocatori di tutti i livelli.
+- **Immagini vibranti:** Goditi una grafica colorata abbinata a meccaniche di gioco fluide e soddisfacenti.
+- **Supporto non in linea:** Per la maggior parte dei giochi non è richiesta alcuna connessione Internet attiva.
+- **Classifiche condivise:** Sfida i tuoi amici e monitora i tuoi punteggi più alti nelle classifiche globali.
+- **Progresso strutturato:** Completamente gratuito con premi di gioco trasparenti.
 
 ## Come installare
 
@@ -39,4 +38,4 @@
 
 Creato da [WireonwebLabs](https://wireonweblabs.netlify.app) · Supporto: wireonweblabs@gmail.com
 
-<sub>Parole chiave: simly, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Parole chiave: semplicemente, retrò e arcade, giochi Android, giochi retrò, porticato, giochi mobili, scaricare l'apk</sub>

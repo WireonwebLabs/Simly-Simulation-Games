@@ -8,25 +8,24 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Simly-Simulation-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Simly-Simulation-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Simly** — Discover Simly the ultimate Simulation Games
+**Simly** — Откройте для себя лучшие игры-симуляторы Simly
 
-[**⬇ Download Simly APK**](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases/download/v15/Simly-v15.apk) · [Все версии](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/simly)
+[**⬇ Скачать Simly APK**](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases/download/v15/Simly-v15.apk) · [Все версии](https://github.com/WireonwebLabs/Simly-Simulation-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/simly)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Simly banner" />
   <img src="assets/screenshot-1.png" width="230" alt="Simly screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Simly screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Simly screenshot 3" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Simly screenshot 3" />
 </p>
 
 ## Возможности
 
-- **Why Players Choose Simly:** Weekly Content Updates: Fresh new games are added regularly to keep the library exciting.
-- **Accessible Controls:** Super easy to play and navigate, making it an excellent choice for players of all skill levels.
-- **Vibrant Visuals:** Enjoy colorful graphics paired with smooth, satisfying gameplay mechanics.
-- **Offline Support:** No active internet connection required for the majority of the games.
-- **Shared Leaderboards:** Challenge your friends and track your high scores on global leaderboards.
-- **Structured Progress:** Completely free to play with transparent in-game rewards.
+- **Доступные элементы управления:** В игру очень легко играть и ориентироваться, что делает ее отличным выбором для игроков любого уровня подготовки.
+- **Яркие визуальные эффекты:** Наслаждайтесь красочной графикой в ​​сочетании с плавным и приятным игровым процессом.
+- **Оффлайн поддержка:** Для большинства игр не требуется активное подключение к Интернету.
+- **Общие таблицы лидеров:** Бросьте вызов своим друзьям и отслеживайте свои рекорды в глобальных таблицах лидеров.
+- **Структурированный прогресс:** Совершенно бесплатно играть с прозрачными внутриигровыми наградами.
 
 ## Как установить
 
@@ -39,4 +38,4 @@
 
 Разработано [WireonwebLabs](https://wireonweblabs.netlify.app) · Поддержка: wireonweblabs@gmail.com
 
-<sub>Ключевые слова: simly, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Ключевые слова: просто, ретро и аркада, андроид игры, ретро игры, аркада, мобильные игры, скачать APK</sub>

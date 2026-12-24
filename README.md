@@ -16,12 +16,11 @@
   <img src="assets/banner.webp" width="100%" alt="Simly banner" />
   <img src="assets/screenshot-1.png" width="230" alt="Simly screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Simly screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Simly screenshot 3" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Simly screenshot 3" />
 </p>
 
 ## Features
 
-- **Why Players Choose Simly:** Weekly Content Updates: Fresh new games are added regularly to keep the library exciting.
 - **Accessible Controls:** Super easy to play and navigate, making it an excellent choice for players of all skill levels.
 - **Vibrant Visuals:** Enjoy colorful graphics paired with smooth, satisfying gameplay mechanics.
 - **Offline Support:** No active internet connection required for the majority of the games.
